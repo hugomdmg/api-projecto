@@ -26,7 +26,7 @@ app.use('/chat', chat);
 
 
 
-app.listen(process.env.PORT || 3000);
+//app.listen(process.env.PORT || 3000);
 
 
 await connectDB()
@@ -41,3 +41,5 @@ async function connectDB() {
 
 }
 
+
+export default app
